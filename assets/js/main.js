@@ -219,7 +219,16 @@ function initHeroSlider() {
   }
 
   updateSlide(0);
+  // Sin rotación automática si la persona pidió reducir el movimiento
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   startTimer();
+  // Pausa mientras el mouse o el foco están sobre la portada, o la pestaña no está visible
+  const hero = slider.closest('section') || slider;
+  hero.addEventListener('mouseenter', () => { if (timer) clearInterval(timer); timer = null; });
+  hero.addEventListener('mouseleave', startTimer);
+  hero.addEventListener('focusin', () => { if (timer) clearInterval(timer); timer = null; });
+  hero.addEventListener('focusout', startTimer);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { if (timer) clearInterval(timer); timer = null; } else { startTimer(); } });
 }
 
 // Ocultar la barra hacia arriba al hacer scroll hacia abajo y desplegarla al subir o volver arriba
@@ -450,13 +459,13 @@ function initMasterLineageTree() {
         const idx = parseInt(node.getAttribute('data-master-idx'), 10);
         if (idx === index) {
           node.classList.add('active');
-          node.setAttribute('aria-selected', 'true');
+          node.setAttribute(node.getAttribute('role') === 'tab' ? 'aria-selected' : 'aria-pressed', 'true');
           if (node.closest('.lineage-timeline-track')) {
             node.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
           }
         } else {
           node.classList.remove('active');
-          node.setAttribute('aria-selected', 'false');
+          node.setAttribute(node.getAttribute('role') === 'tab' ? 'aria-selected' : 'aria-pressed', 'false');
         }
       });
 
