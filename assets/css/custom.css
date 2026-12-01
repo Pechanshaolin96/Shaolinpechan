@@ -1915,3 +1915,4 @@ h2[id], h3[id], section[id] { scroll-margin-top: 84px; }
 .pc-inner main .master-feature-box:not(.lin2 *) { background: var(--pc-ink) !important; background-image: none !important; border: 0 !important; box-shadow: none !important; color: #E6DFD3 !important; }
 .pc-inner main .master-feature-box:not(.lin2 *) span { color: #E6DFD3 !important; }
 .pc-inner main .master-feature-box:not(.lin2 *) .material-symbols-outlined { color: var(--pc-gold) !important; }
+.ph-quote { position: relative; margin: 16px 0 0; max-width: 34em; padding-left: 16px; border-left: 3px solid var(--pc-seal); font: italic 16px/1.6 var(--pc-zh), 'Noto Serif SC', serif; color: #57534E; }
