@@ -1960,3 +1960,31 @@ h2[id], h3[id], section[id] { scroll-margin-top: 84px; }
 @media (prefers-reduced-motion: reduce) { .ki-plus { transition: none; } }
 .ki-end .ki-end-zh { margin: 0 auto; font-family: var(--pc-zh), serif; font-size: 56px; line-height: 1.1; color: var(--pc-seal); }
 .ki-aside ul { list-style: disc; }
+
+/* ---------- Artículos ---------- */
+.ar-meta { position: relative; margin: 18px 0 0; font-size: 14px; color: #635C54; }
+.ar-body { max-width: 760px; margin: 0 auto; padding: 8px 40px 88px; box-sizing: border-box; }
+.ar-body > p, .ar-body > ul { font-size: 18px; line-height: 1.75; color: #2E2B28; margin: 0 0 18px; }
+.ar-body > ul { padding-left: 22px; list-style: disc; }
+.ar-body > ul li { margin-bottom: 8px; }
+.pc-inner main .ar-body h2 { margin: 48px 0 16px; font-size: clamp(26px, 3vw, 32px); line-height: 1.2; font-weight: 700; }
+.ar-table-wrap { overflow-x: auto; margin: 0 0 18px; }
+.ar-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.55; }
+.ar-table caption { text-align: left; font-size: 14px; color: #635C54; padding-bottom: 10px; }
+.ar-table th, .ar-table td { padding: 14px 12px; border-bottom: 1px solid var(--pc-line); vertical-align: top; text-align: left; }
+.ar-table thead th { border-bottom: 2px solid var(--pc-ink); font: 700 17px var(--pc-zh), 'Noto Serif SC', serif; }
+.ar-table tbody th { font-weight: 700; width: 22%; color: var(--pc-seal); }
+.ar-note { font-size: 15px !important; color: #635C54 !important; border-left: 3px solid var(--pc-line); padding-left: 14px; }
+.ar-cta { margin: 48px 0 0; padding: 28px; border-radius: 8px; background: var(--pc-ink); color: var(--pc-paper); }
+.pc-inner main .ar-cta h2 { margin: 0 0 10px; color: var(--pc-paper); font-size: 26px; }
+.ar-cta p { margin: 0; color: #E6DFD3; font-size: 16px; line-height: 1.6; }
+.ar-cta .pc-btn-line { color: var(--pc-paper) !important; }
+.ar-cta a:focus-visible { outline-color: var(--pc-gold); }
+.ar-sources, .ar-related { margin-top: 40px; }
+.pc-inner main .ar-sources h2, .pc-inner main .ar-related h2 { margin: 0 0 12px; font-size: 20px; }
+.ar-sources ul, .ar-related ul { margin: 0; padding-left: 20px; list-style: disc; line-height: 1.8; font-size: 15px; }
+.ar-sources a, .ar-related a, .ar-reads a { color: var(--pc-seal); text-decoration: underline; text-underline-offset: 3px; }
+.ar-reads { max-width: 1180px; margin: 0 auto; padding: 0 40px 72px; box-sizing: border-box; }
+.ar-reads h2 { margin: 0 0 12px; font-size: 22px; }
+.ar-reads ul { margin: 0; padding-left: 20px; list-style: disc; line-height: 1.9; font-size: 16px; }
+@media (max-width: 760px) { .ar-body, .ar-reads { padding-left: 20px; padding-right: 20px; } .ar-body > p { font-size: 17px; } }
