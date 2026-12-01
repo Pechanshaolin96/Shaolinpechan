@@ -1916,3 +1916,47 @@ h2[id], h3[id], section[id] { scroll-margin-top: 84px; }
 .pc-inner main .master-feature-box:not(.lin2 *) span { color: #E6DFD3 !important; }
 .pc-inner main .master-feature-box:not(.lin2 *) .material-symbols-outlined { color: var(--pc-gold) !important; }
 .ph-quote { position: relative; margin: 16px 0 0; max-width: 34em; padding-left: 16px; border-left: 3px solid var(--pc-seal); font: italic 16px/1.6 var(--pc-zh), 'Noto Serif SC', serif; color: #57534E; }
+
+/* ---------- Página Kung Fu infantil (bloques de la plantilla Disciplina) ---------- */
+.ki-wrap { max-width: 1180px; margin: 0 auto; padding-left: 40px; padding-right: 40px; box-sizing: border-box; }
+.ki-sec { padding-top: 88px; padding-bottom: 88px; }
+.ki-band { background: var(--pc-paper-2); padding: 80px 0; }
+.ki-two { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.ki-faqs { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+.pc-inner main .ki-band h2, .pc-inner main .ki-sec h2 { margin: 0 0 20px; font-size: clamp(30px, 3.4vw, 38px); line-height: 1.15; font-weight: 700; }
+.ki-band p { margin: 0 0 16px; max-width: 38em; font-size: 17px; line-height: 1.75; color: #2E2B28; }
+.ki-aside { background: var(--pc-ink); color: var(--pc-paper); border-radius: 8px; padding: 28px; }
+.ki-aside h3 { margin: 0 0 14px; font: 700 22px var(--pc-zh), 'Noto Serif SC', serif; color: var(--pc-paper); }
+.ki-aside ul { margin: 0 0 22px; padding-left: 18px; line-height: 1.9; font-size: 15px; color: #E6DFD3; }
+.ki-aside .pc-btn { display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.ki-aside .pc-btn:focus-visible { outline: 3px solid var(--pc-gold); outline-offset: 3px; }
+.ki-learn-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.ki-learn { display: flex; flex-direction: column; gap: 12px; border-top: 2px solid var(--pc-ink); padding-top: 20px; }
+.ki-learn-zh { font-family: var(--pc-zh), serif; font-size: 44px; line-height: 1; color: var(--pc-seal); }
+.ki-learn h3 { margin: 0; font: 700 21px var(--pc-zh), 'Noto Serif SC', serif; }
+.ki-learn p { margin: 0; font-size: 15px; line-height: 1.6; color: #44403C; }
+.ki-faq { border-top: 1px solid #CFC4B2; padding: 20px 0; }
+.ki-faq:last-child { border-bottom: 1px solid #CFC4B2; }
+.ki-faq summary { display: flex; justify-content: space-between; gap: 16px; cursor: pointer; list-style: none; font: 700 19px/1.35 var(--pc-zh), 'Noto Serif SC', serif; }
+.ki-faq summary::-webkit-details-marker { display: none; }
+.ki-faq summary:focus-visible { outline: 3px solid var(--pc-seal); outline-offset: 4px; }
+.ki-plus { color: var(--pc-seal); transition: transform .2s ease; }
+.ki-faq[open] .ki-plus { transform: rotate(45deg); }
+.ki-faq p { margin: 12px 0 0; font-size: 16px; line-height: 1.65; color: #44403C; }
+.ki-end { text-align: center; }
+.ki-end-zh { margin: 0; font-family: var(--pc-zh), serif; font-size: 56px; line-height: 1.1; color: var(--pc-seal); }
+.ki-end h2 { margin-top: 12px !important; }
+.ki-end p { margin: 0 auto; max-width: 36em; font-size: 17px; color: #44403C; }
+.ki-end p a, .ph-lead a { color: var(--pc-seal); text-decoration: underline; text-underline-offset: 3px; }
+.ki-center { justify-content: center; }
+@media (max-width: 900px) {
+  .ki-wrap { padding-left: 20px; padding-right: 20px; }
+  .ki-two, .ki-faqs { grid-template-columns: 1fr; gap: 28px; }
+  .ki-learn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+  .ki-sec { padding-top: 64px; padding-bottom: 64px; }
+  .ki-band { padding: 56px 0; }
+}
+@media (max-width: 520px) { .ki-learn-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .ki-plus { transition: none; } }
+.ki-end .ki-end-zh { margin: 0 auto; font-family: var(--pc-zh), serif; font-size: 56px; line-height: 1.1; color: var(--pc-seal); }
+.ki-aside ul { list-style: disc; }
